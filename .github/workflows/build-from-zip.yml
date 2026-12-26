@@ -23,7 +23,7 @@ jobs:
           java-version: "25"
 
       - name: Extract project source
-        run: unzip -o "TFF_Camera_v12s.11_Java_source.zip" -d src-project
+        run: unzip -o "TFF_Camera_v12s.12_Java_source.zip" -d src-project
 
       - name: Build mod
         working-directory: src-project
